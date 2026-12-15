@@ -56,6 +56,7 @@ export function Footer({ minimal = false }: FooterProps) {
       links: [
         { href: "/about", label: es ? "Nosotros" : "About us" },
         { href: "/directorio", label: es ? "Directorio de proyectos" : "Project directory" },
+        { href: "/historia", label: es ? "Historia" : "History" },
       ],
     },
     {

@@ -49,6 +49,7 @@ export function Navbar({ overlay = false }: { overlay?: boolean }) {
     { href: "/#cursos", label: es ? "Cursos" : "Courses" },
     { href: "/#como-funciona", label: es ? "Cómo funciona" : "How it works" },
     { href: "/directorio", label: es ? "Directorio" : "Directory" },
+    { href: "/historia", label: es ? "Historia" : "History" },
     { href: "/about", label: es ? "Nosotros" : "About" },
   ];
 
